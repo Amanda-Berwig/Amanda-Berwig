@@ -53,14 +53,6 @@ Sou formada em Biomedicina, mas minha paixão pela tecnologia me levou a buscar 
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=amanda-berwig&show_icons=true&hide_border=true&theme=transparent&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanda-berwig&layout=compact&hide_border=true&theme=transparent" />
-</div>
-
----
 
 ### 📬 Contato
 
